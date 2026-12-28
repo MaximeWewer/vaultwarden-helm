@@ -301,7 +301,7 @@ Vaultwarden itself exposes no Prometheus endpoint: its data comes from the expor
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://charts.rustfs.com | rustfs | 1.0.* |
+| https://charts.rustfs.com | rustfs | 1.1.* |
 
 ## Values
 
